@@ -39,15 +39,15 @@ export const metadata: Metadata = {
    *
    * Google supplies a tag like:
    *   <meta name="google-site-verification" content="AbC123..." />
-   * Paste ONLY the content value below and uncomment the block — Next
-   * renders the meta tag into <head> automatically.
+   * Only the content value goes here — Next renders the meta tag into
+   * <head> automatically.
    *
    * Tracking scripts do NOT go here. They belong in
    * components/Analytics.tsx.
    */
-  // verification: {
-  //   google: "PASTE_THE_CONTENT_VALUE_HERE",
-  // },
+  verification: {
+    google: "ddzrA-HdKAKZDCyiCXrk0J0YQ4XEBrEcHMFuTMc5uVQ",
+  },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
